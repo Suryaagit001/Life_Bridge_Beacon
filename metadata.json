@@ -1,0 +1,6 @@
+{
+  "name": "LifeBridge Beacon",
+  "description": "AI-powered emergency companion bridging the critical minutes between an accident and professional medical help.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
